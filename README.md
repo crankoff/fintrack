@@ -29,43 +29,6 @@ npm run dev
 
 Приложение откроется на `http://localhost:5173`
 
-## Деплой на GitHub Pages
-
-### 1. Создать репозиторий на GitHub
-
-Создайте новый репозиторий с именем `fintrack` на github.com.
-
-### 2. Инициализировать Git и загрузить код
-
-```bash
-git init
-git add .
-git commit -m "init: FinTrack diploma project"
-git branch -M main
-git remote add origin https://github.com/ВАШ_USERNAME/fintrack.git
-git push -u origin main
-```
-
-### 3. Задеплоить на GitHub Pages
-
-```bash
-npm run deploy
-```
-
-Команда соберёт проект и автоматически создаст ветку `gh-pages`.
-
-### 4. Включить GitHub Pages
-
-В настройках репозитория (Settings → Pages):
-- Source: `Deploy from a branch`
-- Branch: `gh-pages` / `/ (root)`
-- Сохранить
-
-Приложение будет доступно по адресу:
-```
-https://ВАШ_USERNAME.github.io/fintrack/
-```
-
 ## Структура проекта
 
 ```
